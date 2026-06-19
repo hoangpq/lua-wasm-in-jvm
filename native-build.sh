@@ -1,0 +1,1 @@
+mvn -Pnative package -DskipTests 2>&1
